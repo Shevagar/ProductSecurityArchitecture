@@ -41,3 +41,7 @@ A reference security architecture for connected embedded products spanning devic
 See [trust-boundaries.md](trust-boundaries.md), [device-identity-and-pki.md](device-identity-and-pki.md), and [secure-update.md](secure-update.md).
 
 All scenarios are fictional reference designs and contain no employer/customer architecture.
+
+## License
+
+Licensed under the Apache License, Version 2.0 (Apache-2.0). See [LICENSE](LICENSE) for details.
